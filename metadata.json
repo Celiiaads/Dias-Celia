@@ -1,0 +1,5 @@
+{
+  "name": "Lila - Célia's Voice Agent",
+  "description": "A voice-enabled interactive CV for Célia Dias, powered by Gemini Live API.",
+  "requestFramePermissions": ["microphone"]
+}
